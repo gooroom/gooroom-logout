@@ -1,0 +1,22 @@
+gooroom-logout (0.1.0+dev5~1.gbp60c123) unstable; urgency=medium
+
+  ** SNAPSHOT build @60c123d6486600f0192f8095da100983bb50ef52 **
+
+  [ cjheo ]
+  * Commit for building
+  * Updated dependency
+  * Update #1
+
+  [ user ]
+  * Update sources regarding copyright
+
+  [ Gooroom Autobuilder ]
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Thu, 10 Oct 2019 16:23:36 +0900
+
+gooroom-logout (0.1.0) unstable; urgency=medium
+
+  * Initial Release.
+
+ -- gooroom <gooroom@gooroom.kr>  Tue, 08 Jan 2019 16:41:19 +0900
+
