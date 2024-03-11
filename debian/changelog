@@ -1,3 +1,10 @@
+gooroom-logout (4.0.0+grm4u1) unstable; urgency=medium
+
+  [ jongkyung.woo ]
+  * [919582e7] Rebuild on gooroom-4.0
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Mon, 11 Mar 2024 19:16:33 +0900
+
 gooroom-logout (0.3.0+grm3u1) unstable; urgency=medium
 
   [ jongkyung.woo ]
