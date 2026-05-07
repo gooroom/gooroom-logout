@@ -1,0 +1,4 @@
+gooroom-logout source: no-nmu-in-changelog
+gooroom-logout source: source-nmu-has-incorrect-version-number
+gooroom-logout source: latest-debian-changelog-entry-without-new-date
+gooroom-logout source: unknown-field Original-Maintainer
